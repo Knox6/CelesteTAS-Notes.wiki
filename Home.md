@@ -5,3 +5,4 @@ lorem
 lorem ipsum
 # 3:
 Lorem.
+$p_{stop}$
